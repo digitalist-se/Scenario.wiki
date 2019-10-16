@@ -3,7 +3,7 @@ See https://developer.matomo.org/guides/events for how you could use these event
 
 ## \Piwik\Plugins\Scenario\Tasks::checkCoreArchive
 ```
-Scenario.checkCoreArchive.end
+Scenario.checkCoreArchive
 ```
 
 ### Callback signature:
